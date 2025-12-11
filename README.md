@@ -1,24 +1,66 @@
-## 👋 Olá, sou Mário Júnior!
+# 👋 Olá! Eu sou o Mário Júnior
 
-Desenvolvedor em transição de carreira, com paixão por **Inteligência Artificial (IA), Machine Learning e Automação** utilizando a linguagem **Python**. Minha experiência anterior em Back-end (C#/SQL) me fornece a lógica e a base de dados necessária para a área.
+🚀 Desenvolvedor em transição para **Inteligência Artificial**, com foco em **Python**, **IA Generativa**, **Agentes**, **Automação** e **Manipulação de Dados**.  
+Tenho base em **Back-end (C# + SQL)** e experiência prática em lógica, consultas e estruturação de sistemas — hoje aplicando tudo isso no universo de IA.
 
-### 🧠 Meu Foco Atual: Python e IA Generativa
+---
 
-| Habilidade | Status | Ferramentas |
-| :--- | :--- | :--- |
-| **Python** | ✅ Ativamente estudando | Pandas, NumPy, Scikit-learn |
-| **IA Generativa** | 🧑‍💻 Em Laboratório | OpenAI API, Google Gemini, LangChain |
-| **Automação** | 📈 Pronta para aplicação | Web Scraping, Manipulação de Arquivos (Excel, PDF) |
+## 🔥 Foco Atual: Engenharia de IA Generativa
 
-### 📂 Portfólio em Andamento (Evidência de Estudo)
+**Aprendendo e construindo projetos reais envolvendo:**
 
-Este é o portfólio dos meus estudos, refletindo o meu aprendizado na **Formação de Engenheiro de IA Generativa**.
+| Área                | Status Atual            | Ferramentas / Tecnologias |
+|--------------------|-------------------------|----------------------------|
+| **Python**         | 🟢 Estudando e praticando | Pandas, Regex, Requests, TQDM |
+| **IA Generativa**  | 🧪 Laboratório ativo       | OpenAI, Google Gemini, LangChain |
+| **Automação**      | 🚀 Pronto para uso         | Web Scraping, Manipulação de arquivos, ETL |
+| **Agentes de IA**  | 🏗️ Em construção           | LangChain Agents, ferramentas personalizadas |
+| **Dados**          | 🔧 Em desenvolvimento       | CSV, Parquet, limpeza e normalização |
 
-* **[Link para Python-Fundamentos]:** Exercícios de sintaxe e estrutura de dados de cursos básicos.
-* **[Link para Python-Automacao-Pratica]:** Scripts de automação para tarefas de dados (limpeza e extração).
-* **[Link para GenAI-Labs]:** Projetos usando as APIs e frameworks de LLMs (Gemini, OpenAI e LangChain).
+---
 
-### 🔗 Conecte-se Comigo
+## 📂 Portfólio em Evolução
 
-* **LinkedIn:** https://www.linkedin.com/in/juniormvs
-* **E-mail:** juniormvs@hotmail.com
+Aqui você encontra meu avanço prático na Formação de Engenheiro de IA Generativa e nos projetos paralelos que estou construindo enquanto estudo.
+
+### 🧱 Fundamentos de Python
+- Exercícios de lógica, estrutura de dados e manipulação de arquivos.
+- **Link:** _(adicione aqui quando subir o repo)_
+
+### ⚙️ Automação Prática
+- Scripts reais de automação: limpeza de dados, extração, web scraping e organização de arquivos.
+- **Link:** _(adicione aqui)_
+
+### 🤖 IA Generativa e LLMs
+- Projetos usando **OpenAI**, **Gemini**, **LangChain**, criação de assistentes, modelos conversacionais e automações baseadas em LLM.
+- **Link:** _(adicione aqui)_
+
+### 🗃️ Projetos Reais (Em construção)
+- Extração massiva de CNPJs de arquivos grandes  
+- Organizador de bases legadas (ETL streaming)  
+- Agente de Telecom para análise e geração de ofertas  
+- Chatbot para criação de conteúdo com LLMs  
+
+_(Esses links serão adicionados conforme construirmos os projetos juntos.)_
+
+---
+
+## 🛣️ Roadmap de Evolução (2025)
+
+- [ ] Finalizar base sólida de Python  
+- [ ] Criar portfólio com **projetos reais e aplicáveis**  
+- [ ] Dominar LangChain (chains, tools, agents, memory)  
+- [ ] Criar agentes aplicados ao mercado (Telecom, Vendas, Dados)  
+- [ ] Publicar estudos e projetos no LinkedIn semanalmente  
+- [ ] Conquistar minha primeira vaga/cliente como Engenheiro de IA Generativa  
+
+---
+
+## 🔗 Conecte-se Comigo
+
+- **LinkedIn:** https://www.linkedin.com/in/juniormvs  
+- **E-mail:** juniormvs@hotmail.com  
+
+---
+
+> 💬 *Este repositório é meu painel de evolução em IA. Cada projeto representa uma etapa da minha transição profissional para Engenharia de IA Generativa.*
