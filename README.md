@@ -41,8 +41,6 @@ Aqui você encontra meu avanço prático na Formação de Engenheiro de IA Gener
 - Agente de Telecom para análise e geração de ofertas  
 - Chatbot para criação de conteúdo com LLMs  
 
-_(Esses links serão adicionados conforme construirmos os projetos juntos.)_
-
 ---
 
 ## 🛣️ Roadmap de Evolução (2025)
